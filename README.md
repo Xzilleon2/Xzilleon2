@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 🎓 BS Computer Science Student at University of Mindanao  
-💡 Hobby: Focused on **Back-end Web Development** and technical/creative writing. I bring ideas to life by building responsive, scalable web applications—handling backend logic.  
+💡 Focused on **Back-end Web Development** and technical/creative writing. I bring ideas to life by building responsive, scalable web         applications—handling backend logic.  
 🤖 Passionate about Web Development  
 💬 I love collaborating with others, contributing to open-source projects, and learning through hands-on experience.
 
