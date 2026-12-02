@@ -23,8 +23,6 @@
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/-R-276DC3?style=flat&logo=r&logoColor=white)
-![Godot](https://img.shields.io/badge/-Godot-478CBF?style=flat&logo=godot-engine&logoColor=white)
 
 ### ⚙️ Frameworks & Tools
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white)
@@ -35,6 +33,5 @@
 ### 💡 Special Interests
 - ⚙️ Automated Task & Workflow Innovation 
 - 🧠 AI & Machine Learning Projects  
-- 🌍 Open Source Contributions  
 - 🎮 Game Development & Pixel Art  
 - 🚀 Startup Building & Community Empowerment
